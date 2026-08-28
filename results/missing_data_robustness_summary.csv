@@ -1,0 +1,4 @@
+Domain,KeyScenario,ROC_AUC,AUCDrop,Brier,ClassFlipRate,Interpretation
+Single-gene missingness,Missing BCL2,0.8491543579678453,0.0578191840668764,0.1019144837909768,0.1112359550561797,Most sensitive individual missing gene under frozen-reference mean imputation.
+Random missingness burden,5 randomly missing genes per patient,0.8336172755087037,0.073356266526018,0.1069079664449557,0.1146067415730337,Median result across 100 repeated patient-specific random missingness simulations.
+Targeted missingness,"BCL2,ACSL4,MYC,MKI67,GPX4",0.6099241290948935,0.2970494129398283,0.1377354817325919,0.1882022471910112,Cumulative removal according to observed single-gene sensitivity ranking.
